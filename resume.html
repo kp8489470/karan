@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Kalagouda Patil Resume">
+<title>Kalagouda Patil | Resume</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+.resume-container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 35px;
+    background: #151f38;
+    border: 1px solid #263653;
+    border-radius: 15px;
+}
+
+.resume-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.resume-photo {
+    width: 145px;
+    height: 145px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #55d6be;
+    margin-bottom: 15px;
+}
+
+.resume-header h1 {
+    color: #55d6be;
+}
+
+.resume-header p {
+    color: #c4cadd;
+}
+
+.resume-section {
+    margin-bottom: 25px;
+}
+
+.resume-section h2 {
+    color: #55d6be;
+    font-size: 22px;
+    border-bottom: 2px solid #55d6be;
+    padding-bottom: 7px;
+    margin-bottom: 12px;
+}
+
+.resume-section p,
+.resume-section li {
+    color: #c4cadd;
+    margin-bottom: 8px;
+}
+
+.resume-section ul {
+    padding-left: 25px;
+}
+
+.back-btn {
+    display: inline-block;
+    margin: 20px 5px;
+    padding: 11px 25px;
+    background: #55d6be;
+    color: #07111d;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+@media(max-width: 600px) {
+    .resume-container {
+        margin: 20px 12px;
+        padding: 20px;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+        color: black;
+    }
+
+    header, footer, .back-btn {
+        display: none;
+    }
+
+    .resume-container {
+        background: white;
+        color: black;
+        border: none;
+        margin: 0;
+    }
+
+    .resume-section p,
+    .resume-section li,
+    .resume-header p {
+        color: black;
+    }
+
+    .resume-section h2,
+    .resume-header h1 {
+        color: #111;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Kalagouda.</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="https://github.com/kp8489470" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+</header>
+
+<main>
+
+<div class="resume-container">
+
+    <div class="resume-header">
+
+        <img src="profile.jpeg"
+             alt="Kalagouda Patil"
+             class="resume-photo">
+
+        <h1>KALAGOUDA PATIL</h1>
+
+        <p>Computer Science Engineering Student</p>
+
+        <p>MMEC, Belagavi</p>
+
+        <p>Email: kp529226@gmail.com</p>
+
+        <p>Mobile: 9036245875</p>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/kp8489470">
+                github.com/kp8489470
+            </a>
+        </p>
+
+    </div>
+
+    <div class="resume-section">
+        <h2>Career Objective</h2>
+
+        <p>
+            To build a successful career in the field of Computer Science
+            by improving my technical knowledge, programming skills and
+            practical experience while learning new technologies.
+        </p>
+    </div>
+
+    <div class="resume-section">
+        <h2>Education</h2>
+
+        <p><strong>Course:</strong> B.E. Computer Science Engineering</p>
+
+        <p><strong>College:</strong> MMEC, Belagavi</p>
+
+        <p><strong>USN:</strong> 2MM24CS023</p>
+    </div>
+
+    <div class="resume-section">
+        <h2>Technical Skills</h2>
+
+        <ul>
+            <li>C Programming</li>
+            <li>Python Basics</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript Basics</li>
+            <li>UNIX Basics</li>
+        </ul>
+    </div>
+
+    <div class="resume-section">
+        <h2>Project</h2>
+
+        <p><strong>Personal Portfolio Website</strong></p>
+
+        <p>
+            Created a personal portfolio website using HTML and CSS
+            to display personal information, skills, biodata and resume.
+        </p>
+    </div>
+
+    <div class="resume-section">
+        <h2>Personal Details</h2>
+
+        <p><strong>Name:</strong> Kalagouda Patil</p>
+
+        <p><strong>USN:</strong> 2MM24CS023</p>
+
+        <p><strong>College:</strong> MMEC, Belagavi</p>
+    </div>
+
+    <div style="text-align:center;">
+        <a href="index.html" class="back-btn">Back to Home</a>
+
+        <a href="#" onclick="window.print(); return false;" class="back-btn">
+            Download / Print Resume
+        </a>
+    </div>
+
+</div>
+
+</main>
+
+<footer>
+    <p>© 2026 Kalagouda Patil | Resume</p>
+</footer>
+
+</body>
+</html>
